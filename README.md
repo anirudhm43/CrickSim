@@ -1,12 +1,12 @@
-# CrickSim
-🏏 CrickSim – Cricket Match Simulation & Analysis in C
+🏏 CrickSim
 
+CrickSim – Cricket Match Simulation & Analysis in C
 
-📌 Overview
+📌 Overview:
 
 CrickSim is a Cricket Match Simulation & Analysis System written in C programming. It allows you to select teams from a predefined player file, simulate a 10-over cricket match, track player performance, and store results in an output file. The project combines data structures, file I/O, and randomization to provide a realistic cricket experience.
 
-✨ Features
+✨ Features:
 
 Team Selection – Choose teams from Players.txt (with role, strike rate, economy, average).
 
@@ -24,7 +24,7 @@ Result Storage – Full summary saved to match_results.txt.
 
 Ball-by-Ball Commentary – Console output with realistic match flow.
 
-🛠️ Tech Stack
+🛠️ Tech Stack:
 
 Language: C
 
@@ -40,7 +40,7 @@ Randomization (rand())
 
 Control Structures (Loops, if-else)
 
-🚀 Installation & Setup
+🚀 Installation & Setup:
 
 Clone this repository:
 
@@ -58,9 +58,13 @@ Run the program:
 ./cricket
 
 
-Ensure Players.txt is in the same directory (contains player details).
+Download Players.txt (from this repository) and ensure it is placed in the same directory as the program.
 
-📊 Example Output
+This file contains all player details (name, role, batting strike rate, bowling economy, and average).
+
+Without it, the program will not run correctly.
+
+📊 Example Output:
 
 Console Commentary:
 
@@ -78,7 +82,7 @@ Virat Kohli – Runs: 12, Balls: 4, SR: 300.00, Out
 Shreyas Iyer – Runs: 18, Balls: 6, SR: 300.00, Not Out
 Pat Cummins – Wickets: 2, Economy: 5.00
 
-🔮 Future Enhancements
+🔮 Future Enhancements:
 
 Extend to T20 (20 overs) / ODI (50 overs) formats.
 
@@ -95,4 +99,5 @@ Contributions are welcome! Fork the repo, create a feature branch, and submit a 
 📜 License
 
 This project is licensed under the MIT License – feel free to use and modify.
-Author -anirudh
+
+👤 Author – Anirudh M
