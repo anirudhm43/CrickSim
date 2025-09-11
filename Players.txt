@@ -1,0 +1,66 @@
+# Team: India
+Rohit Sharma, Batsman, 92.5, 48.7, 140
+Virat Kohli, Batsman, 93.2, 58.7, 122
+Shubman Gill, Batsman, 96.1, 52.8, 126
+Shreyas Iyer, Batsman, 91.3, 45.6, 113
+KL Rahul, Wicketkeeper, 89.4, 44.2, 112
+Hardik Pandya, All-Rounder, 136.2, 33.1, 90
+Ravindra Jadeja, All-Rounder, 89.8 / 4.6, 32.5 / 24.8, 87 / 5-33
+Jasprit Bumrah, Bowler, 4.4, 22.3, 4-39
+Mohammed Shami, Bowler, 4.8, 24.1, 5-18
+Kuldeep Yadav, Bowler, 5.1, 26.7, 4-36
+Mohammed Siraj, Bowler, 5.2, 25.4, 4-21
+
+# Team: Australia
+David Warner, Batsman, 98.5, 46.2, 163
+Steve Smith, Batsman, 87.9, 52.4, 132
+Travis Head, Batsman, 96.5, 41.8, 137
+Marnus Labuschagne, Batsman, 83.6, 39.4, 108
+Glenn Maxwell, All-Rounder, 150.3 / 5.4, 37.2 / 27.1, 201* / 4-40
+Mitchell Marsh, All-Rounder, 129.2, 36.8, 126
+Pat Cummins, Bowler, 5.2, 26.3, 4-29
+Mitchell Starc, Bowler, 5.5, 23.9, 5-26
+Josh Hazlewood, Bowler, 4.7, 24.5, 3-38
+Adam Zampa, Bowler, 5.3, 27.0, 4-47
+Alex Carey, Wicketkeeper, 89.1, 34.2, 95
+
+# Team: England
+Jos Buttler, Wicketkeeper, 118.7, 41.5, 129
+Joe Root, Batsman, 92.4, 51.3, 133
+Jonny Bairstow, Batsman, 103.6, 45.8, 141
+Ben Stokes, All-Rounder, 128.2 / 5.8, 39.6 / 28.5, 182 / 4-45
+Moeen Ali, All-Rounder, 112.5 / 5.5, 32.1 / 29.4, 115 / 4-49
+Chris Woakes, Bowler, 5.0, 27.8, 4-37
+Mark Wood, Bowler, 5.4, 28.2, 3-35
+Adil Rashid, Bowler, 5.1, 26.9, 4-43
+Liam Livingstone, All-Rounder, 134.5 / 5.9, 31.2 / 30.3, 97 / 3-33
+Harry Brook, Batsman, 98.3, 42.9, 105
+Dawid Malan, Batsman, 97.2, 44.8, 140
+
+# Team: Pakistan
+Babar Azam, Batsman, 90.7, 52.1, 125
+Mohammad Rizwan, Wicketkeeper, 88.4, 48.2, 131
+Fakhar Zaman, Batsman, 107.3, 40.5, 193*
+Shadab Khan, All-Rounder, 125.4 / 5.7, 34.9 / 28.7, 86 / 4-42
+Shaheen Afridi, Bowler, 5.1, 22.7, 6-35
+Haris Rauf, Bowler, 5.8, 29.1, 4-55
+Naseem Shah, Bowler, 4.9, 26.3, 4-26
+Imam-ul-Haq, Batsman, 88.1, 41.3, 131
+Iftikhar Ahmed, All-Rounder, 130.7 / 5.9, 36.8 / 30.4, 94 / 3-32
+Mohammad Nawaz, All-Rounder, 116.8 / 5.6, 33.5 / 28.8, 77 / 4-40
+Salman Agha, Batsman, 93.4, 38.6, 107
+
+# Team: New Zealand
+Kane Williamson, Batsman, 89.2, 50.9, 148
+Devon Conway, Batsman, 95.6, 44.5, 152
+Rachin Ravindra, All-Rounder, 110.2 / 5.4, 39.2 / 26.9, 123 / 3-36
+Trent Boult, Bowler, 4.7, 23.8, 5-27
+Tim Southee, Bowler, 5.3, 27.2, 4-33
+Matt Henry, Bowler, 5.1, 26.6, 4-29
+Mitchell Santner, All-Rounder, 98.7 / 4.9, 31.4 / 24.3, 87 / 5-33
+Tom Latham, Wicketkeeper, 88.6, 37.8, 111
+Glenn Phillips, All-Rounder, 120.3 / 5.6, 34.5 / 29.1, 102 / 4-35
+Daryl Mitchell, Batsman, 103.4, 41.9, 138
+Lockie Ferguson, Bowler, 5.7, 28.1, 3-42
+
+...
